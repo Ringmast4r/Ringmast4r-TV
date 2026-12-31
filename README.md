@@ -1,15 +1,10 @@
-<div align="center">
+![Ringmast4r TV](docs/visuals/hero.webp)
 
-<img width="100%" alt="RINGMAST4R TV" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:7F1D7B&height=220&section=header&text=RINGMAST4R%20TV&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Web%20%7C%20Docker%20%7C%20ErsatzTV%20%7C%20IPTV&descSize=16&descAlignY=58"/>
+<div align="center">
 
 `Web` [`Docker`](https://www.docker.com/) [`ErsatzTV`](https://ersatztv.org/) `IPTV` - Run your own 24/7 cable TV station from your media library: themed channels, a Prevue-style guide, and a CRT-green web player. Built on ErsatzTV.
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7F1D7B&center=true&vCenter=true&multiline=true&repeat=true&width=950&height=90&lines=Run+your+own+24%2F7+cable+TV+station+from+your+media+library%3A+themed...%3BWeb+%2F+Docker+%2F+ErsatzTV+%2F+IPTV)](https://git.io/typing-svg)
-
-<br>
-
-[![Project](https://img.shields.io/badge/Project-Ringmast4r--TV-7F1D7B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ringmast4r/Ringmast4r-TV)
-[![Format](https://img.shields.io/badge/Format-Docker-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ringmast4r/Ringmast4r-TV/tree/main)
+![Docker](https://img.shields.io/badge/Docker-7F1D7B?style=for-the-badge&labelColor=101722) ![ErsatzTV](https://img.shields.io/badge/ErsatzTV-7F1D7B?style=for-the-badge&labelColor=101722) ![IPTV](https://img.shields.io/badge/IPTV-7F1D7B?style=for-the-badge&labelColor=101722) ![HLS](https://img.shields.io/badge/HLS-7F1D7B?style=for-the-badge&labelColor=101722)
 
 [![Stars](https://img.shields.io/github/stars/Ringmast4r/Ringmast4r-TV?style=flat-square&color=7F1D7B)](https://github.com/Ringmast4r/Ringmast4r-TV/stargazers)
 [![Forks](https://img.shields.io/github/forks/Ringmast4r/Ringmast4r-TV?style=flat-square&color=7F1D7B)](https://github.com/Ringmast4r/Ringmast4r-TV/network/members)
@@ -21,6 +16,8 @@
 ---
 
 # RINGMAST4R // TV
+
+## `> what_is_this`
 
 Turn your own media library into a 24/7 cable TV station: themed channels that run
 around the clock, a Prevue-style scrolling guide on channel 1, and a CRT-green web
@@ -34,6 +31,14 @@ Built on [ErsatzTV](https://ersatztv.org/) (the fake-live-TV engine), [hls.js]
 the proxy config that makes browser playback actually work, channel-building
 SQL, a tag taxonomy, a commercials downloader, and every gotcha that cost us a
 weekend so it does not cost you one.
+
+## `> screens`
+
+The channel guide scrolls through the current and next programs. This recording uses an offline sample schedule in the web player.
+
+![Ringmast4r TV · interface](docs/visuals/walkthrough.webp)
+
+<p align="center"><img width="32%" alt="Channels" src="docs/visuals/tile-1.webp"> <img width="32%" alt="Program guide" src="docs/visuals/tile-2.webp"> <img width="32%" alt="Web player" src="docs/visuals/tile-3.webp"></p>
 
 <a id="what-you-get"></a>
 ## `> what_you_get`
@@ -130,8 +135,16 @@ MIT licensed. Build your own station.
 
 ---
 
-<div align="center">
+## `> architecture`
 
-<img width="100%" alt="RINGMAST4R TV footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F1D7B,100:000000&height=120&section=footer&text=RINGMAST4R%20%2F%2F%20IPTV&fontSize=18&fontColor=ffffff&fontAlignY=65"/>
+Channel schedules live in ErsatzTV. The web player reads the channel lineup and XMLTV program times through nginx. The guide and video share the same channel numbers.
 
-</div>
+## `> tech_stack --full`
+
+Docker Compose starts the services. ErsatzTV manages the schedule, nginx routes requests, and HTML, CSS and JavaScript display the station. The browser uses hls.js for HTTP Live Streaming.
+
+## `> related_projects`
+
+[Television](https://github.com/Ringmast4r/Television) · [ErsatzTV](https://ersatztv.org/)
+
+![Ringmast4r TV](docs/visuals/foot.webp)
